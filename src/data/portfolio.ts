@@ -13,7 +13,7 @@ export const personalInfo = {
   location: "Hyderabad, Telangana, India",
   email: "navadeep285@gmail.com",
   phone: "+91 9966746465",
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/Kodam Navadeep resume Latest.pdf",
   available: true,
 };
 
